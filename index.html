@@ -3,41 +3,90 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hassebrock.site | Coming Soon</title>
+  <meta name="description" content="Personal landing page with about, projects, and contact info.">
+  <title>Hassebrock.site | Home</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <nav>
-      <div class="logo">hassebrock.site</div>
-      <ul class="nav-links">
+    <nav class="container nav-container">
+      <a href="#home" class="logo">hassebrock.site</a>
+      <button class="mobile-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#links">Links</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle" aria-label="Toggle dark mode">🌙</button></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <h1>Welcome to Hassebrock.site</h1>
-      <p>A simple, customizable website template ready for your content.</p>
-      <a href="#contact" class="btn">Get in Touch</a>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Welcome to Hassebrock.site</h1>
+        <p>A clean, responsive space for my work, ideas, and connections.</p>
+        <a href="#projects" class="btn">Explore My Work</a>
+      </div>
     </section>
 
-    <section id="about" class="container">
-      <h2>About</h2>
-      <p>This is a placeholder section. Replace this text with your own story, project details, or portfolio highlights. The layout is fully responsive and built with modern CSS.</p>
+    <section id="about" class="container section">
+      <h2>About Me</h2>
+      <p>Placeholder text for your biography. Share your background, skills, passions, and what drives you. This section is fully responsive and adapts beautifully to any screen size.</p>
     </section>
 
-    <section id="contact" class="container">
-      <h2>Contact</h2>
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>Brief description of your first project. Link to GitHub, demo, or documentation.</p>
+          <a href="#" class="btn-sm">View Project</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Description of your second project. Highlight technologies used and key outcomes.</p>
+          <a href="#" class="btn-sm">View Project</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Description of your third project. Keep it concise and impactful.</p>
+          <a href="#" class="btn-sm">View Project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="links" class="container section">
+      <h2>Useful Links</h2>
+      <ul class="link-list">
+        <li><a href="#">GitHub Profile</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">Twitter / X</a></li>
+        <li><a href="#">Resume / CV</a></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Get in Touch</h2>
+      <p>Have a question or want to collaborate? Reach out below.</p>
       <p>Email: <a href="mailto:you@hassebrock.site">you@hassebrock.site</a></p>
-      <p>Replace this with your actual contact info, social links, or a working form later.</p>
+      <form class="contact-form" action="#" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
     </section>
   </main>
 
   <footer>
-    <p>&copy; <span id="year"></span> hassebrock.site. All rights reserved.</p>
+    <div class="container">
+      <p>&copy; <span id="year"></span> hassebrock.site. All rights reserved.</p>
+    </div>
   </footer>
 
   <script src="js/main.js"></script>
